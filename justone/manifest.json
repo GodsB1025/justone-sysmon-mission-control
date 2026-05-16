@@ -12,7 +12,6 @@
   "stack": ["Node.js", "ANSI", "PowerShell", "ESM"],
   "installCommand": "npm install",
   "startCommand": "node bin/sysmon.js",
-  "localUrl": "",
   "summary": "Zero-dependency, full-screen terminal system monitor with NASA mission-control aesthetic. 1Hz refresh of CPU (total + per-core sparkline), memory, disk, network throughput, and top processes. Linux/macOS/Windows.",
   "thumbnailPath": null,
   "screenshotPath": null

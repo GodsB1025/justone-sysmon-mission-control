@@ -1,0 +1,29 @@
+{
+  "name": "sysmon-tui",
+  "version": "0.1.0",
+  "description": "NASA mission-control flavored full-screen terminal system monitor. Zero npm dependencies.",
+  "type": "module",
+  "bin": {
+    "sysmon": "bin/sysmon.js"
+  },
+  "scripts": {
+    "start": "node bin/sysmon.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "tui",
+    "cli",
+    "system-monitor",
+    "htop",
+    "ansi",
+    "no-deps"
+  ],
+  "license": "MIT",
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ]
+}

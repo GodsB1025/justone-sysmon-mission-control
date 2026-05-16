@@ -1,0 +1,19 @@
+{
+  "version": "1",
+  "title": "sysmon — Mission Control TUI",
+  "prompt": "Node 기반 터미널 시스템 모니터 CLI 도구. 1초마다 CPU 사용률, 메모리, 디스크, 네트워크 throughput, top 5 프로세스를 ANSI 색상과 박스 문자(─│┌┐└┘)로 깔끔하게 표시하는 풀스크린 TUI. 종료는 q 또는 Ctrl-C. NASA 미션 컨트롤 미감 (시안/앰버 액센트, 다크 배경, 모노스페이스). package.json 의 bin 으로 등록해서 npm link 후 sysmon 명령으로 실행 가능. Node 20+ 만 필요, 외부 npm 의존 없이 os/child_process/process.stdout 만 사용. README 에 스크린샷 placeholder + npm install 예시.",
+  "promptHash": "sha256:5df4dfd9fe4552f2a75194b30a929de011ce6c171fa36b09cbce4baebaac05d1",
+  "promptLockedAt": "2026-05-16T10:59:38.140Z",
+  "agent": "claude-code",
+  "agentVersion": "",
+  "model": "",
+  "permissionMode": "bypassPermissions",
+  "projectType": "cli",
+  "stack": ["Node.js", "ANSI", "PowerShell", "ESM"],
+  "installCommand": "npm install",
+  "startCommand": "node bin/sysmon.js",
+  "localUrl": "",
+  "summary": "Zero-dependency, full-screen terminal system monitor with NASA mission-control aesthetic. 1Hz refresh of CPU (total + per-core sparkline), memory, disk, network throughput, and top processes. Linux/macOS/Windows.",
+  "thumbnailPath": null,
+  "screenshotPath": null
+}
